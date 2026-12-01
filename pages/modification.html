@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hôtel Chambord | Modifier mon compte</title>
+
+    <link rel="stylesheet" href="../css/bootstrap.css">
+    <link rel="stylesheet" href="../css/global.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-light sticky-top shadow">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="../index.html">
+            <img src="../img/logo_Hotel_Chambord-all.png" class="logo" alt="Logo Hôtel Chambord">
+        </a>
+
+        <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item"><a class="nav-link" href="../index.html">Accueil</a></li>
+                <li class="nav-item"><a class="nav-link" href="chambres.html">Chambres</a></li>
+                <li class="nav-item"><a class="nav-link" href="restaurant.html">Restaurant</a></li>
+                <li class="nav-item"><a class="nav-link" href="spa.html">Spa</a></li>
+                <li class="nav-item"><a class="nav-link" href="activites.html">Activités</a></li>
+                <li class="nav-item"><a class="nav-link" href="reservation.html">Réservation</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- CONTENU -->
+<main class="container py-5">
+
+    <div class="text-center mb-5">
+        <h1>Modifier mon compte</h1>
+        <p>Vous pouvez modifier vos informations personnelles.</p>
+    </div>
+
+    <div class="card shadow-sm border-0 p-4 mx-auto" style="max-width:600px">
+
+        <form action="#" method="post">
+
+            <!-- ID CLIENT CACHE -->
+            <input type="hidden" name="id_client" value="">
+
+            <div class="mb-3">
+                <label class="form-label">Nom</label>
+                <input type="text" name="nom" class="form-control" placeholder="Votre nom" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Prénom</label>
+                <input type="text" name="prenom" class="form-control" placeholder="Votre prénom" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Adresse email</label>
+                <input type="email" name="email" class="form-control" placeholder="Votre email" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Nouveau mot de passe</label>
+                <input type="password" name="mot_de_passe" class="form-control" placeholder="Nouveau mot de passe">
+            </div>
+
+            <button type="submit" class="btn btn-dark w-100">
+                Enregistrer les modifications
+            </button>
+
+        </form>
+
+    </div>
+
+</main>
+
+<footer class="text-center p-4 mt-5">
+    <p>© 2026 Hôtel Chambord - Tous droits réservés.</p>
+</footer>
+
+<script src="../js/bootstrap.js"></script>
+
+</body>
+</html>

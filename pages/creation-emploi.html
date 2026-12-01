@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hôtel Chambord | Création emplois</title>
+
+    <link rel="stylesheet" href="../css/bootstrap.css">
+    <link rel="stylesheet" href="../css/global.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-light sticky-top shadow">
+    <div class="container-fluid">
+
+        <a class="navbar-brand" href="../index.html">
+            <img src="../img/logo_Hotel_Chambord-all.png" class="logo" alt="Logo Hôtel Chambord">
+        </a>
+
+        <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item"><a class="nav-link" href="../index.html">Accueil</a></li>
+                <li class="nav-item"><a class="nav-link" href="chambres.html">Chambres</a></li>
+                <li class="nav-item"><a class="nav-link" href="restaurant.html">Restaurant</a></li>
+                <li class="nav-item"><a class="nav-link" href="spa.html">Spa</a></li>
+                <li class="nav-item"><a class="nav-link" href="activites.html">Activités</a></li>
+                <li class="nav-item"><a class="nav-link" href="reservation.html">Réservation</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main class="container py-5">
+
+    <div class="text-center mb-5">
+        <h1>Gestion des emplois</h1>
+        <p>Ajoutez de nouvelles offres d'emploi à l'Hôtel Chambord.</p>
+    </div>
+
+    <!-- FORMULAIRE -->
+    <div class="card shadow-sm border-0 p-4 mb-5">
+
+        <h3 class="mb-4">Ajouter une offre d'emploi</h3>
+
+        <form action="#" method="post">
+
+            <div class="mb-3">
+                <label class="form-label">Titre du poste</label>
+                <input type="text" name="titre" class="form-control" placeholder="Ex : Réceptionniste" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Description du poste</label>
+                <textarea name="description" class="form-control" rows="4" required></textarea>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Compétences requises</label>
+                <textarea name="competences" class="form-control" rows="3" placeholder="Ex : Accueil, organisation, anglais..."></textarea>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Type de contrat</label>
+                <select name="contrat" class="form-select" required>
+                    <option value="">Choisir un contrat</option>
+                    <option>CDI</option>
+                    <option>CDD</option>
+                    <option>Stage</option>
+                    <option>Alternance</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Date de publication</label>
+                <input type="date" name="date_publication" class="form-control">
+            </div>
+
+            <button type="submit" class="btn btn-dark">
+                Ajouter l'offre
+            </button>
+
+        </form>
+
+    </div>
+
+    <!-- LISTE DES OFFRES -->
+    <h3 class="mb-4">Offres existantes</h3>
+
+    <div class="table-responsive">
+
+        <table class="table table-bordered table-striped">
+
+            <thead class="table-dark">
+                <tr>
+                    <th>Poste</th>
+                    <th>Contrat</th>
+                    <th>Description</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>Réceptionniste</td>
+                    <td>CDI</td>
+                    <td>Accueil des clients et gestion des arrivées.</td>
+                    <td>
+                        <button class="btn btn-sm btn-outline-dark">Modifier</button>
+                        <button class="btn btn-sm btn-outline-danger">Supprimer</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Employé SPA</td>
+                    <td>CDD</td>
+                    <td>Accueil et accompagnement des clients du spa.</td>
+                    <td>
+                        <button class="btn btn-sm btn-outline-dark">Modifier</button>
+                        <button class="btn btn-sm btn-outline-danger">Supprimer</button>
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</main>
+
+<footer class="text-center p-4 mt-5">
+    <p>© 2026 Hôtel Chambord - Tous droits réservés.</p>
+</footer>
+
+<script src="../js/bootstrap.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/bootstrap.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="../css/global.css" />
+    <link rel="icon" href="../img/logo_Hotel_Chambord-ico.png" />
+    <title>
+      HOTEL CHAMBORD | Chambres cosy à luxueuse avec un confort raffiné
+    </title>
+  </head>
+  <body>
+    <!-- Header avec le logo et le menu de navigation -->
+    <header class="">
+      <div class="bandeau-bg-reservation"></div>
+    </header>
+    <nav class="navbar navbar-expand-lg bg-light sticky-top shadow">
+        <div class="container-fluid">
+
+            <a class="navbar-brand" href="../index.html">
+                <img src="../img/logo_Hotel_Chambord-all.png"
+                    alt="Logo Hôtel Chambord" class="logo">
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav me-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Accueil</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="chambres.html">Chambres</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="restaurant.html">Restaurant</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="spa.html">Spa</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="activites.html">Activités</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="reservation.html">Réservation</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="avis.html">Avis</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="connexion.html">
+                            <i class="fa-solid fa-user"></i> Connexion
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+<main class="container py-5">
+
+    <div class="text-center mb-5">
+        <h1>Découvrez nos services</h1>
+        <p>Profitez d'un séjour unique au cœur du domaine de Chambord.</p>
+    </div>
+
+    <!-- CHAMBRES -->
+
+    <h2 class="mb-4">Nos chambres</h2>
+
+    <div class="row g-4 mb-5">
+
+        <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm">
+                <img src="../img/chambre-toure.jpg" class="card-img-top"
+                style="height:230px; object-fit:cover;" alt="La Tour du Relais">
+                <div class="card-body">
+                    <h4>La Tour du Relais</h4>
+                    <p>Une chambre unique avec vue sur le château et la rivière.
+                    Profitez d'un lit king-size et d'une baignoire spa.</p>
+                    <button class="btn btn-dark" onclick="ouvrirReservation('La Tour du Relais')">Réserver</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm">
+                <img src="../img/chambre-luxe.jpg" class="card-img-top"
+                style="height:230px; object-fit:cover;" alt="Chambre Luxe">
+                <div class="card-body">
+                    <h4>Chambres Luxe</h4>
+                    <p>Des chambres élégantes avec lit king-size et salle
+                    de bain privative. Vue sur le château ou la rivière.</p>
+                    <button class="btn btn-dark" onclick="ouvrirReservation('Chambre Luxe')">Réserver</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm">
+                <img src="../img/chambre-suite.jpg" class="card-img-top"
+                style="height:230px; object-fit:cover;" alt="Suite vue château">
+                <div class="card-body">
+                    <h4>Suite vue château</h4>
+                    <p>Un grand espace avec lit king-size, coin salon
+                    et vue imprenable sur le château.</p>
+                    <button class="btn btn-dark" onclick="ouvrirReservation('Suite vue château')">Réserver</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm">
+                <img src="../img/chambre-cosy.jpg" class="card-img-top"
+                style="height:230px; object-fit:cover;" alt="Chambre Cosy">
+                <div class="card-body">
+                    <h4>Chambres Cosy</h4>
+                    <p>Une ambiance chaleureuse avec lit queen-size
+                    et salle de bain privative.</p>
+                    <button class="btn btn-dark" onclick="ouvrirReservation('Chambre Cosy')">Réserver</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- RESTAURANT -->
+
+    <hr class="my-5">
+
+    <h2 class="mb-4">Notre restaurant</h2>
+
+    <div class="row align-items-center mb-5">
+
+        <div class="col-md-5">
+            <img src="../img/salle_restaurant.jpg"
+            class="img-fluid rounded" alt="Salle du restaurant">
+        </div>
+
+        <div class="col-md-7">
+            <h3>La Table seigneuriale</h3>
+            <p>
+                Découvrez une cuisine raffinée préparée avec des produits
+                locaux et de saison. Notre chef vous propose des plats
+                signatures dans un cadre élégant.
+            </p>
+            <button class="btn btn-dark"
+            onclick="ouvrirReservation('Restaurant - La Table seigneuriale')">
+                Réserver une table
+            </button>
+        </div>
+
+    </div>
+
+
+    <!-- SPA -->
+
+    <hr class="my-5">
+
+    <h2 class="mb-4">Notre espace bien-être</h2>
+
+    <div class="row align-items-center mb-4">
+
+        <div class="col-md-5">
+            <img src="../img/spa.jpg"
+            class="img-fluid rounded" alt="Spa de l'hôtel">
+        </div>
+
+        <div class="col-md-7">
+            <h3>Le SPA de l'hôtel Chambord</h3>
+            <p>
+                Profitez de nos massages, du sauna, du hammam et du
+                jacuzzi extérieur avec vue sur le château.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="row g-3 mb-5">
+
+        <div class="col-md-4">
+            <div class="card h-100 p-3">
+                <h5>Demi-journée au spa</h5>
+                <h4>90 €</h4>
+                <p>Accès au spa, soin visage et massage relaxant.</p>
+                <button class="btn btn-dark mt-auto"
+                onclick="ouvrirReservation('Demi-journée au spa')">Réserver</button>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100 p-3">
+                <h5>Morning Spa</h5>
+                <h4>49 € / personne</h4>
+                <p>Petit déjeuner et accès à l'espace bien-être.</p>
+                <button class="btn btn-dark mt-auto"
+                onclick="ouvrirReservation('Morning Spa')">Réserver</button>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card h-100 p-3">
+                <h5>Déjeuner & Spa</h5>
+                <h4>135 € / personne</h4>
+                <p>Déjeuner, massage et accès à l'espace bien-être.</p>
+                <button class="btn btn-dark mt-auto"
+                onclick="ouvrirReservation('Déjeuner et Spa')">Réserver</button>
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- ACTIVITES -->
+
+    <hr class="my-5">
+
+    <h2 class="mb-4">Nos activités</h2>
+
+    <div class="row g-4 mb-5">
+
+        <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm">
+                <img src="../img/mongolfiere-2.jpg"
+                class="card-img-top" style="height:230px;object-fit:cover;"
+                alt="Montgolfière">
+                <div class="card-body">
+                    <h4>Montgolfière</h4>
+                    <p>Découvrez les paysages de la Loire depuis le ciel.</p>
+                    <button class="btn btn-dark"
+                    onclick="ouvrirReservation('Montgolfière')">Réserver</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm">
+                <img src="../img/balade-velo.jpg"
+                class="card-img-top" style="height:230px;object-fit:cover;"
+                alt="Balade à vélo">
+                <div class="card-body">
+                    <h4>Balade à vélo</h4>
+                    <p>Partez à la découverte des chemins autour du domaine.</p>
+                    <button class="btn btn-dark"
+                    onclick="ouvrirReservation('Balade à vélo')">Réserver</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm">
+                <img src="../img/golf.jpg"
+                class="card-img-top" style="height:230px;object-fit:cover;"
+                alt="Golf">
+                <div class="card-body">
+                    <h4>Golf</h4>
+                    <p>Profitez d'un moment sportif dans un cadre naturel.</p>
+                    <button class="btn btn-dark"
+                    onclick="ouvrirReservation('Golf')">Réserver</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card h-100 border-0 shadow-sm">
+                <img src="../img/chateau-2.jpg"
+                class="card-img-top" style="height:230px;object-fit:cover;"
+                alt="Château de Chambord">
+                <div class="card-body">
+                    <h4>Visite du château</h4>
+                    <p>Découvrez l'histoire et l'architecture du château.</p>
+                    <button class="btn btn-dark"
+                    onclick="ouvrirReservation('Visite du château')">Réserver</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- FORMULAIRE DE RESERVATION -->
+
+    <hr class="my-5">
+
+    <div id="formulaireReservation" class="card shadow-sm border-0 p-4 mb-5">
+
+        <h2 class="mb-3">Votre réservation</h2>
+
+        <p>Complétez les informations pour envoyer votre demande.</p>
+
+        <form action="#" method="post">
+
+            <div class="mb-3">
+                <label class="form-label">Service choisi</label>
+                <input type="text" id="serviceChoisi"
+                class="form-control" readonly required>
+            </div>
+
+            <div class="row">
+
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Nom</label>
+                    <input type="text" class="form-control" required>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Prénom</label>
+                    <input type="text" class="form-control" required>
+                </div>
+
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Adresse email</label>
+                <input type="email" class="form-control" required>
+            </div>
+
+            <div class="row">
+
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Date souhaitée</label>
+                    <input type="date" class="form-control" required>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Nombre de personnes</label>
+                    <input type="number" class="form-control"
+                    min="1" value="2" required>
+                </div>
+
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Message supplémentaire</label>
+                <textarea class="form-control" rows="4"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-dark">
+                Envoyer ma demande
+            </button>
+
+        </form>
+
+    </div>
+
+</main>
+
+
+<!-- SCRIPT DU FORMULAIRE -->
+
+<script>
+
+    function ouvrirReservation(service) {
+
+        document.getElementById("serviceChoisi").value = service;
+
+        document.getElementById("formulaireReservation").scrollIntoView({
+            behavior: "smooth"
+        });
+
+    }
+
+</script>

@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hôtel Chambord | Administration</title>
+
+    <link rel="stylesheet" href="../css/bootstrap.css">
+    <link rel="stylesheet" href="../css/global.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-light sticky-top shadow">
+    <div class="container-fluid">
+
+        <a class="navbar-brand" href="../index.html">
+            <img src="../img/logo_Hotel_Chambord-all.png" class="logo" alt="Logo Hôtel Chambord">
+        </a>
+
+        <button class="navbar-toggler" type="button"
+        data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav me-auto">
+                <li class="nav-item"><a class="nav-link" href="../index.html">Accueil</a></li>
+                <li class="nav-item"><a class="nav-link" href="chambres.html">Chambres</a></li>
+                <li class="nav-item"><a class="nav-link" href="restaurant.html">Restaurant</a></li>
+                <li class="nav-item"><a class="nav-link" href="spa.html">Spa</a></li>
+                <li class="nav-item"><a class="nav-link" href="activites.html">Activités</a></li>
+            </ul>
+        </div>
+
+    </div>
+</nav>
+
+<main class="container py-5">
+
+    <div class="text-center mb-5">
+        <h1>Administration</h1>
+        <p>Gestion des utilisateurs et des services de l'hôtel.</p>
+    </div>
+
+    <!-- AJOUT UTILISATEUR -->
+    <div class="card shadow-sm border-0 p-4 mb-5">
+
+        <h3 class="mb-4">Ajouter un compte</h3>
+
+        <form action="#" method="post">
+
+            <div class="row">
+
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Nom</label>
+                    <input type="text" name="nom" class="form-control" required>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Prénom</label>
+                    <input type="text" name="prenom" class="form-control" required>
+                </div>
+
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input type="email" name="email" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Mot de passe</label>
+                <input type="password" name="mot_de_passe" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Rôle du compte</label>
+                <select name="role" class="form-select" required>
+                    <option value="">Choisir un rôle</option>
+                    <option value="client">Client</option>
+                    <option value="admin">Administrateur</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn btn-dark">
+                Ajouter le compte
+            </button>
+
+        </form>
+
+    </div>
+
+
+    <!-- AJOUT SERVICE -->
+    <div class="card shadow-sm border-0 p-4 mb-5">
+
+        <h3 class="mb-4">Ajouter un service</h3>
+
+        <form action="#" method="post">
+
+            <div class="mb-3">
+                <label class="form-label">Nom du service</label>
+                <input type="text" name="nom_service" class="form-control" placeholder="Ex : Chambre Luxe" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Description</label>
+                <textarea name="description" class="form-control" rows="3"></textarea>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Prix (€)</label>
+                <input type="number" name="prix" class="form-control" min="0" step="0.01">
+            </div>
+
+            <button type="submit" class="btn btn-dark">
+                Ajouter le service
+            </button>
+
+        </form>
+
+    </div>
+
+
+    <!-- RECHERCHE ET TRI -->
+    <h3 class="mb-3">Liste des utilisateurs</h3>
+
+    <div class="row mb-3">
+
+        <div class="col-md-6">
+            <input type="search" class="form-control"
+            placeholder="Rechercher un utilisateur...">
+        </div>
+
+        <div class="col-md-6">
+            <select class="form-select">
+                <option>Trier par rôle</option>
+                <option>Client</option>
+                <option>Administrateur</option>
+            </select>
+        </div>
+
+    </div>
+
+    <!-- TABLEAU UTILISATEURS -->
+    <div class="table-responsive mb-5">
+
+        <table class="table table-bordered table-striped">
+
+            <thead class="table-dark">
+                <tr>
+                    <th>Nom</th>
+                    <th>Prénom</th>
+                    <th>Email</th>
+                    <th>Rôle</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>Martin</td>
+                    <td>Lucas</td>
+                    <td>lucas@email.fr</td>
+                    <td>Client</td>
+                    <td>
+                        <button class="btn btn-sm btn-outline-dark">Modifier</button>
+                        <button class="btn btn-sm btn-outline-danger"
+                        onclick="return confirm('Voulez-vous supprimer ce compte ?')">
+                            Supprimer
+                        </button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Durand</td>
+                    <td>Emma</td>
+                    <td>emma@email.fr</td>
+                    <td>Administrateur</td>
+                    <td>
+                        <button class="btn btn-sm btn-outline-dark">Modifier</button>
+                        <button class="btn btn-sm btn-outline-danger"
+                        onclick="return confirm('Voulez-vous supprimer ce compte ?')">
+                            Supprimer
+                        </button>
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+
+    <!-- TABLEAU SERVICES -->
+    <h3 class="mb-3">Liste des services</h3>
+
+    <div class="table-responsive">
+
+        <table class="table table-bordered table-striped">
+
+            <thead class="table-dark">
+                <tr>
+                    <th>Service</th>
+                    <th>Description</th>
+                    <th>Prix</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>Chambre Luxe</td>
+                    <td>Chambre avec vue sur le château.</td>
+                    <td>À définir</td>
+                    <td>
+                        <button class="btn btn-sm btn-outline-dark">Modifier</button>
+                        <button class="btn btn-sm btn-outline-danger"
+                        onclick="return confirm('Supprimer ce service ?')">
+                            Supprimer
+                        </button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Spa</td>
+                    <td>Espace bien-être et relaxation.</td>
+                    <td>90 €</td>
+                    <td>
+                        <button class="btn btn-sm btn-outline-dark">Modifier</button>
+                        <button class="btn btn-sm btn-outline-danger"
+                        onclick="return confirm('Supprimer ce service ?')">
+                            Supprimer
+                        </button>
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</main>
+
+<footer class="text-center p-4 mt-5">
+    <p>© 2026 Hôtel Chambord - Tous droits réservés.</p>
+</footer>
+
+<script src="../js/bootstrap.js"></script>
+
+</body>
+</html>
